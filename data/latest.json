@@ -1,27 +1,27 @@
 {
- "session": "premarket",
- "generated_utc": "2026-12-03T13:56+00:00",
+ "session": "open",
+ "generated_utc": "2026-12-03T14:46+00:00",
  "capital_usd": 1000,
  "market_context": {
   "SPY": {
-   "last": 738.86,
-   "day_chg_pct": -0.03
+   "last": 734.41,
+   "day_chg_pct": -0.6
   },
   "QQQ": {
-   "last": 666.26,
-   "day_chg_pct": -0.56
+   "last": 666.15,
+   "day_chg_pct": -0.02
   },
   "^VIX": {
-   "last": 20.81,
-   "day_chg_pct": 13.22
+   "last": 19.96,
+   "day_chg_pct": 8.6
   }
  },
  "shortlist": [
   {
    "symbol": "COIN",
    "prev_close": 108.1,
-   "last_price": 96.84,
-   "gap_pct": -10.42,
+   "last_price": 97.28,
+   "gap_pct": -10.01,
    "atr14": 7.31,
    "atr_pct": 6.76,
    "rsi14": 27.5,
@@ -37,8 +37,8 @@
   {
    "symbol": "CRM",
    "prev_close": 192.37,
-   "last_price": 175.15,
-   "gap_pct": -8.95,
+   "last_price": 171.02,
+   "gap_pct": -11.1,
    "atr14": 8.17,
    "atr_pct": 4.25,
    "rsi14": 29.7,
@@ -52,44 +52,10 @@
    "ret_20d_pct": -13.42
   },
   {
-   "symbol": "NVDA",
-   "prev_close": 151.72,
-   "last_price": 147.88,
-   "gap_pct": -2.53,
-   "atr14": 14.18,
-   "atr_pct": 9.35,
-   "rsi14": 40.5,
-   "sma20": 161.7,
-   "sma50": 197.93,
-   "avg_vol20": 373421220,
-   "dollar_vol_m": 56655.5,
-   "prev_high": 153.43,
-   "prev_low": 149.22,
-   "ret_5d_pct": -2.36,
-   "ret_20d_pct": -26.6
-  },
-  {
-   "symbol": "MU",
-   "prev_close": 719.51,
-   "last_price": 735.4,
-   "gap_pct": 2.21,
-   "atr14": 66.43,
-   "atr_pct": 9.23,
-   "rsi14": 42.1,
-   "sma20": 706.84,
-   "sma50": 868.58,
-   "avg_vol20": 38745920,
-   "dollar_vol_m": 27878.1,
-   "prev_high": 759.72,
-   "prev_low": 712.93,
-   "ret_5d_pct": 14.25,
-   "ret_20d_pct": -15.86
-  },
-  {
    "symbol": "AMD",
    "prev_close": 457.75,
-   "last_price": 460.78,
-   "gap_pct": 0.66,
+   "last_price": 473.55,
+   "gap_pct": 3.45,
    "atr14": 43.91,
    "atr_pct": 9.59,
    "rsi14": 37.7,
@@ -103,10 +69,44 @@
    "ret_20d_pct": -5.4
   },
   {
+   "symbol": "MU",
+   "prev_close": 719.51,
+   "last_price": 737.91,
+   "gap_pct": 2.56,
+   "atr14": 66.43,
+   "atr_pct": 9.23,
+   "rsi14": 42.1,
+   "sma20": 706.84,
+   "sma50": 868.58,
+   "avg_vol20": 38745920,
+   "dollar_vol_m": 27878.1,
+   "prev_high": 759.72,
+   "prev_low": 712.93,
+   "ret_5d_pct": 14.25,
+   "ret_20d_pct": -15.86
+  },
+  {
+   "symbol": "NVDA",
+   "prev_close": 151.72,
+   "last_price": 148.12,
+   "gap_pct": -2.37,
+   "atr14": 14.18,
+   "atr_pct": 9.35,
+   "rsi14": 40.5,
+   "sma20": 161.7,
+   "sma50": 197.93,
+   "avg_vol20": 373421220,
+   "dollar_vol_m": 56655.5,
+   "prev_high": 153.43,
+   "prev_low": 149.22,
+   "ret_5d_pct": -2.36,
+   "ret_20d_pct": -26.6
+  },
+  {
    "symbol": "SMCI",
    "prev_close": 25.58,
-   "last_price": 25.68,
-   "gap_pct": 0.39,
+   "last_price": 26.15,
+   "gap_pct": 2.23,
    "atr14": 2.19,
    "atr_pct": 8.54,
    "rsi14": 35.8,
@@ -122,8 +122,8 @@
   {
    "symbol": "ORCL",
    "prev_close": 107.19,
-   "last_price": 105.61,
-   "gap_pct": -1.47,
+   "last_price": 105.14,
+   "gap_pct": -1.91,
    "atr14": 7.21,
    "atr_pct": 6.72,
    "rsi14": 32.1,
@@ -139,8 +139,8 @@
   {
    "symbol": "SHOP",
    "prev_close": 142.56,
-   "last_price": 139.8,
-   "gap_pct": -1.94,
+   "last_price": 139.11,
+   "gap_pct": -2.42,
    "atr14": 8.43,
    "atr_pct": 5.92,
    "rsi14": 44.4,
@@ -155,9 +155,36 @@
   }
  ],
  "paper_only": true,
- "model": "gemini-4-hydrogen",
- "market_view": "Premarket risk-off tone with ^VIX surging 13.22% to 20.81 while QQQ drops 0.56% to 666.26 and SPY sits at 738.86 (-0.03%). Heavy gap-downs in COIN (-10.42%), CRM (-8.95%), and NVDA (-2.53%) signal broad weakness, and every candidate remains well below its 50-day SMA. The few green names (MU +2.21%, AMD +0.66%, SMCI +0.39%) already ran 10.76% to 14.25% over the past 5 days and carry elevated volatility (ATR 8.54% to 9.59%), offering poor long-only risk-reward against a spiking VIX.",
+ "model": "gemini-3.6-flash",
+ "market_view": "SPY is down 0.6% and VIX is surging +8.6% to 19.96, indicating elevated market risk. QQQ is virtually flat (-0.02%), showing relative outperformance in tech where select semiconductor names like MU and AMD are gapping up with strong 5-day momentum.",
  "no_trade": true,
  "picks": [],
- "rejected": []
+ "rejected": [
+  [
+   "MU",
+   "cannot size within capital",
+   {
+    "entry": 737.91,
+    "sl1": 725.0,
+    "sl2": 712.0,
+    "t1": 776.8,
+    "t2": 795.0,
+    "rr_t1": 1.5,
+    "rr_t2": 2.2
+   }
+  ],
+  [
+   "AMD",
+   "cannot size within capital",
+   {
+    "entry": 473.55,
+    "sl1": 466.0,
+    "sl2": 452.0,
+    "t1": 506.0,
+    "t2": 520.0,
+    "rr_t1": 1.51,
+    "rr_t2": 2.16
+   }
+  ]
+ ]
 }

@@ -1,0 +1,190 @@
+{
+ "session": "open",
+ "generated_utc": "2026-12-03T14:46+00:00",
+ "capital_usd": 1000,
+ "market_context": {
+  "SPY": {
+   "last": 734.41,
+   "day_chg_pct": -0.6
+  },
+  "QQQ": {
+   "last": 666.15,
+   "day_chg_pct": -0.02
+  },
+  "^VIX": {
+   "last": 19.96,
+   "day_chg_pct": 8.6
+  }
+ },
+ "shortlist": [
+  {
+   "symbol": "COIN",
+   "prev_close": 108.1,
+   "last_price": 97.28,
+   "gap_pct": -10.01,
+   "atr14": 7.31,
+   "atr_pct": 6.76,
+   "rsi14": 27.5,
+   "sma20": 119.28,
+   "sma50": 152.69,
+   "avg_vol20": 8718490,
+   "dollar_vol_m": 942.5,
+   "prev_high": 110.99,
+   "prev_low": 106.82,
+   "ret_5d_pct": 5.62,
+   "ret_20d_pct": -25.68
+  },
+  {
+   "symbol": "CRM",
+   "prev_close": 192.37,
+   "last_price": 171.02,
+   "gap_pct": -11.1,
+   "atr14": 8.17,
+   "atr_pct": 4.25,
+   "rsi14": 29.7,
+   "sma20": 203.16,
+   "sma50": 222.46,
+   "avg_vol20": 7704420,
+   "dollar_vol_m": 1482.1,
+   "prev_high": 196.57,
+   "prev_low": 191.0,
+   "ret_5d_pct": -0.46,
+   "ret_20d_pct": -13.42
+  },
+  {
+   "symbol": "AMD",
+   "prev_close": 457.75,
+   "last_price": 473.55,
+   "gap_pct": 3.45,
+   "atr14": 43.91,
+   "atr_pct": 9.59,
+   "rsi14": 37.7,
+   "sma20": 476.81,
+   "sma50": 536.94,
+   "avg_vol20": 46108635,
+   "dollar_vol_m": 21106.2,
+   "prev_high": 469.64,
+   "prev_low": 452.08,
+   "ret_5d_pct": 10.76,
+   "ret_20d_pct": -5.4
+  },
+  {
+   "symbol": "MU",
+   "prev_close": 719.51,
+   "last_price": 737.91,
+   "gap_pct": 2.56,
+   "atr14": 66.43,
+   "atr_pct": 9.23,
+   "rsi14": 42.1,
+   "sma20": 706.84,
+   "sma50": 868.58,
+   "avg_vol20": 38745920,
+   "dollar_vol_m": 27878.1,
+   "prev_high": 759.72,
+   "prev_low": 712.93,
+   "ret_5d_pct": 14.25,
+   "ret_20d_pct": -15.86
+  },
+  {
+   "symbol": "NVDA",
+   "prev_close": 151.72,
+   "last_price": 148.12,
+   "gap_pct": -2.37,
+   "atr14": 14.18,
+   "atr_pct": 9.35,
+   "rsi14": 40.5,
+   "sma20": 161.7,
+   "sma50": 197.93,
+   "avg_vol20": 373421220,
+   "dollar_vol_m": 56655.5,
+   "prev_high": 153.43,
+   "prev_low": 149.22,
+   "ret_5d_pct": -2.36,
+   "ret_20d_pct": -26.6
+  },
+  {
+   "symbol": "SMCI",
+   "prev_close": 25.58,
+   "last_price": 26.15,
+   "gap_pct": 2.23,
+   "atr14": 2.19,
+   "atr_pct": 8.54,
+   "rsi14": 35.8,
+   "sma20": 25.72,
+   "sma50": 32.95,
+   "avg_vol20": 46867960,
+   "dollar_vol_m": 1198.9,
+   "prev_high": 25.97,
+   "prev_low": 24.86,
+   "ret_5d_pct": 13.09,
+   "ret_20d_pct": -18.51
+  },
+  {
+   "symbol": "ORCL",
+   "prev_close": 107.19,
+   "last_price": 105.14,
+   "gap_pct": -1.91,
+   "atr14": 7.21,
+   "atr_pct": 6.72,
+   "rsi14": 32.1,
+   "sma20": 114.72,
+   "sma50": 126.87,
+   "avg_vol20": 34540385,
+   "dollar_vol_m": 3702.4,
+   "prev_high": 108.6,
+   "prev_low": 104.28,
+   "ret_5d_pct": -2.11,
+   "ret_20d_pct": -15.06
+  },
+  {
+   "symbol": "SHOP",
+   "prev_close": 142.56,
+   "last_price": 139.11,
+   "gap_pct": -2.42,
+   "atr14": 8.43,
+   "atr_pct": 5.92,
+   "rsi14": 44.4,
+   "sma20": 141.72,
+   "sma50": 153.78,
+   "avg_vol20": 7628115,
+   "dollar_vol_m": 1087.5,
+   "prev_high": 143.66,
+   "prev_low": 139.18,
+   "ret_5d_pct": 7.75,
+   "ret_20d_pct": -0.01
+  }
+ ],
+ "paper_only": true,
+ "model": "gemini-3.6-flash",
+ "market_view": "SPY is down 0.6% and VIX is surging +8.6% to 19.96, indicating elevated market risk. QQQ is virtually flat (-0.02%), showing relative outperformance in tech where select semiconductor names like MU and AMD are gapping up with strong 5-day momentum.",
+ "no_trade": true,
+ "picks": [],
+ "rejected": [
+  [
+   "MU",
+   "cannot size within capital",
+   {
+    "entry": 737.91,
+    "sl1": 725.0,
+    "sl2": 712.0,
+    "t1": 776.8,
+    "t2": 795.0,
+    "rr_t1": 1.5,
+    "rr_t2": 2.2
+   }
+  ],
+  [
+   "AMD",
+   "cannot size within capital",
+   {
+    "entry": 473.55,
+    "sl1": 466.0,
+    "sl2": 452.0,
+    "t1": 506.0,
+    "t2": 520.0,
+    "rr_t1": 1.51,
+    "rr_t2": 2.16
+   }
+  ]
+ ]
+}
