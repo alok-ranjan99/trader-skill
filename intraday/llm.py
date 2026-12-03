@@ -21,13 +21,19 @@ def call(system, prompt, cfg):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         req = urllib.request.Request(url, json.dumps(body).encode(),
             {"content-type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
-        try:
-            with urllib.request.urlopen(req, timeout=180) as r:
-                d = json.load(r)
-            return model, "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"])
-        except urllib.error.HTTPError as e:
-            last = f"{model}: HTTP {e.code} {e.read().decode()[:300]}"
-            print("LLM error", last)
-            if e.code not in (404, 429, 500, 503):
+        for attempt in (1, 2):   # one retry for a busy model
+            try:
+                with urllib.request.urlopen(req, timeout=75) as r:
+                    d = json.load(r)
+                return model, "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"])
+            except urllib.error.HTTPError as e:
+                last = f"{model}: HTTP {e.code} {e.read().decode()[:200]}"
+                print("LLM error", last)
+                if e.code not in (404, 429, 500, 503):
+                    raise RuntimeError("Gemini request rejected. " + last)
+                if e.code == 404: break
+            except Exception as e:   # timeouts, dropped connections, odd responses
+                last = f"{model}: {type(e).__name__} {e}"
+                print("LLM error", last)
                 break
     raise RuntimeError("all Gemini models failed. " + str(last))
