@@ -146,6 +146,7 @@ CSS = """
 .cp{background:#f3f4f8;border:0;border-radius:8px;padding:7px 12px;font:600 12px inherit;cursor:pointer;color:#12163a}
 table{width:100%;border-collapse:collapse}th{text-align:left;color:#6b7194;font-weight:500;font-size:12px;padding:8px 6px}td{padding:11px 6px;border-top:1px solid #f1f2f7;font-size:13px}
 .view{display:none}.view.on{display:block}.note{color:#8a90ad;font-size:12px;margin-top:14px}
+.stale{background:#ffe9e6;color:#a1281a;border-radius:10px;padding:10px 14px;margin-bottom:14px;font-weight:600}.cp[disabled]{opacity:.4;cursor:not-allowed}
 .demo{background:#fff4d6;color:#8a6200;border-radius:10px;padding:10px 14px;margin-bottom:14px;font-weight:600}
 .warn{background:#fff4f2;border:1px solid #ffd5cf;color:#9b2c1f;border-radius:10px;padding:10px 14px;font-size:13px;margin-top:12px}
 .bars i{display:block;height:6px;border-radius:9px;background:#eceef4;position:relative;overflow:hidden;width:90px}.bars i b{position:absolute;left:0;top:0;bottom:0;background:#7c6cff}
@@ -164,6 +165,10 @@ function tick(){const n=nyNow(),d=n.getDay(),m=n.getHours()*60+n.getMinutes();le
  const open=d>0&&d<6&&m>=9*60+30&&m<16*60;const h=Math.floor(t/36e5),mi=Math.floor(t%36e5/6e4);
  document.getElementById('cd').textContent=open?'US market open now':'Next US open in '+h+'h '+mi+'m';document.getElementById('cd').className='chip '+(open?'live':'');}
 tick();setInterval(tick,30000);
+function stale(){const el=document.getElementById('stale');if(!el||!el.dataset.gen)return;const g=new Date(el.dataset.gen);if(isNaN(g))return;
+ const f=x=>x.toLocaleDateString('en-CA',{timeZone:'America/New_York'});const n=nyNow(),m=n.getHours()*60+n.getMinutes();
+ if(f(g)!==f(new Date())||m>=16*60){el.hidden=false;document.querySelectorAll('.cp').forEach(b=>{b.disabled=true;b.textContent='Out of date'})}}
+stale();setInterval(stale,60000);
 """
 
 def main():
@@ -243,7 +248,8 @@ def main():
 
     now = L.get("generated_utc", "-")
     runtxt = (f'{L.get("session")} run, {now} UTC, model {L.get("model")}' if L.get("session") not in (None, "-") else "Waiting for the first run (6:30 PM IST)")
-    banner = '<div class="demo">SAMPLE DATA for design review only. Nothing here is a real result.</div>' if is_demo else ""
+    banner = '<div class="demo">SAMPLE DATA for design review only. Nothing here is a real result.</div>' if is_demo else (
+        f'<div class="stale" id="stale" data-gen="{E(str(L.get("generated_utc","")))}" hidden>This run is out of date (from {E(str(now))} UTC). Do not place its orders. The next run replaces it.</div>' if L.get("picks") or L.get("session") not in (None, "-") else "")
     page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Intraday Desk</title><style>{CSS}</style></head><body><div class="app"><nav class="side">{side}</nav><main class="main">{banner}
 <div class="top"><h1>Dashboard</h1><span class="n">{runtxt}</span></div><div class="chips">{chips}</div>
 <section class="view" id="v-overview"><div class="kpis">{kpis}</div>
