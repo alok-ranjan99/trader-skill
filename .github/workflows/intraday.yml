@@ -1,0 +1,54 @@
+name: intraday
+on:
+  schedule:
+    # Mondays-Fridays UTC. Guard in the job picks the right ones for US winter/summer time.
+    - cron: "0 13 * * 1-5"    # 6:30 PM IST pre-market run
+    - cron: "35 13 * * 1-5"   # open run in US summer (9:35 ET = 7:05 PM IST)
+    - cron: "35 14 * * 1-5"   # open run in US winter (9:35 ET = 8:05 PM IST)
+    - cron: "30 21 * * 1-5"   # after close: score paper trades
+  workflow_dispatch:
+    inputs:
+      session: {description: "premarket | open | evaluate", default: premarket}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Decide session
+        id: s
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import os, datetime as dt
+          from zoneinfo import ZoneInfo
+          sess = os.environ.get("IN_SESSION") or ""
+          now = dt.datetime.now(dt.timezone.utc)
+          ny = now.astimezone(ZoneInfo("America/New_York"))
+          if not sess:
+              mins = ny.hour*60+ny.minute
+              if mins < 9*60: sess = "premarket"      # before 9:00 ET
+              elif 9*60+30 <= mins < 10*60+30: sess = "open"
+              elif mins >= 16*60+15: sess = "evaluate"
+              else: sess = "skip"
+          print("session=" + sess)
+          PY
+        env: {IN_SESSION: "${{ github.event.inputs.session }}"}
+      - name: Run
+        if: steps.s.outputs.session != 'skip'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          S="${{ steps.s.outputs.session }}"
+          if [ "$S" = "evaluate" ]; then python -m intraday.evaluate; else python -m intraday.run "$S"; fi
+          python -m intraday.dashboard
+      - name: Commit results
+        if: steps.s.outputs.session != 'skip'
+        run: |
+          git config user.name "intraday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data docs; git commit -m "intraday ${{ steps.s.outputs.session }} $(date -u +%F)" || exit 0
+          git push
