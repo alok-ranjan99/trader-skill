@@ -10,13 +10,24 @@ def call(system, prompt, cfg):
             {"content-type": "application/json", "x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"})
         with urllib.request.urlopen(req, timeout=180) as r:
             return model, "".join(b.get("text", "") for b in json.load(r)["content"])
-    model = os.environ.get(cfg["llm"]["model_env"], cfg["llm"]["default_model"])
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    import urllib.error
+    first = os.environ.get(cfg["llm"]["model_env"]) or cfg["llm"]["default_model"]
+    chain = [first] + [m for m in ("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite") if m != first]
     body = {"systemInstruction": {"parts": [{"text": system}]},
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}
-    req = urllib.request.Request(url, json.dumps(body).encode(),
-        {"content-type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        d = json.load(r)
-    return model, "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"])
+    last = None
+    for model in chain:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        req = urllib.request.Request(url, json.dumps(body).encode(),
+            {"content-type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                d = json.load(r)
+            return model, "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"])
+        except urllib.error.HTTPError as e:
+            last = f"{model}: HTTP {e.code} {e.read().decode()[:300]}"
+            print("LLM error", last)
+            if e.code not in (404, 429, 500, 503):
+                break
+    raise RuntimeError("all Gemini models failed. " + str(last))
