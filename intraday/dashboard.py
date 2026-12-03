@@ -38,7 +38,7 @@ def demo():
             {"symbol": "PLTR", "entry": 61.20, "sl1": 60.50, "sl2": 59.90, "t1": 63.20, "t2": 65.10, "shares": 7, "notional": 428.4, "confidence": 57,
              "reason": "Up 4% over five days on above-average volume, trading over both moving averages. ATR of 3.1% leaves room for the 1.5R first target.",
              "risk": "Weak QQQ at the open would drag the whole group.", "max_loss_net": -10.3, "gain_t1_net": 11.4, "gain_t2_net": 23.8, "gain_t2_pct_of_capital": 1.89}],
-        "rejected": [["TSLA", "stop wider than 1.5 ATR"]],
+        "rejected": [["TSLA", "stop wider than 1.5 ATR", {"entry": 241.0, "sl1": 236.5, "sl2": 228.0, "t1": 250.0, "t2": 258.0, "rr_t1": 0.69, "rr_t2": 1.31}], ["SMCI", "t1 reward/risk too low", {"entry": 25.5, "sl1": 25.0, "sl2": 24.3, "t1": 26.2, "t2": 27.0, "rr_t1": 0.58, "rr_t2": 1.25}]],
         "shortlist": [{"symbol": s, "last_price": p, "gap_pct": g, "atr_pct": a, "rsi14": r, "ret_5d_pct": w, "dollar_vol_m": v} for s, p, g, a, r, w, v in
             [("AVGO", 412.4, 0.6, 3.4, 58.1, 2.9, 4100), ("PLTR", 61.2, 0.9, 3.1, 61.4, 4.0, 2300), ("NVDA", 150.4, -0.4, 3.0, 49.0, -1.2, 21000), ("AMD", 154.8, 0.2, 3.3, 52.6, 1.1, 6200),
              ("TSLA", 331.5, 1.9, 4.6, 55.0, 3.2, 14500), ("META", 612.3, -0.1, 2.2, 47.3, -0.6, 5200)]]}
@@ -209,8 +209,15 @@ def main():
     if not cards:
         cards = '<div class="card" style="grid-column:1/-1"><h3>No trade today</h3><p class="why">The model found nothing worth risking money on. Standing aside is a valid call and protects the $1,000.</p></div>'
 
-    rej = "".join(f"<tr><td>{E(str(s))}</td><td>{E(r)}</td></tr>" for s, r in L.get("rejected", []))
-    rejb = f'<div class="card" style="margin-top:14px"><h3>Rejected by the safety checks</h3><table><tr><th>Stock</th><th>Reason</th></tr>{rej}</table></div>' if rej else ""
+    def _rrow(x):
+        s, r = x[0], x[1]
+        lv = x[2] if len(x) > 2 and isinstance(x[2], dict) else {}
+        def g(k, f="{:.2f}"):
+            return f.format(lv[k]) if k in lv else "-"
+        return (f"<tr><td>{E(str(s))}</td><td>{E(r)}</td><td>{g('entry')}</td><td>{g('sl2')}</td><td>{g('t1')}</td>"
+                f"<td>{g('rr_t1', '{:.2f}')+(' : 1' if 'rr_t1' in lv else '')}</td></tr>")
+    rej = "".join(_rrow(x) for x in L.get("rejected", []))
+    rejb = f'<div class="card" style="margin-top:14px"><h3>Rejected by the safety checks</h3><table><tr><th>Stock</th><th>Reason</th><th>Entry</th><th>Stop (SL2)</th><th>T1</th><th>T1 reward : risk (needs 1.5)</th></tr>{rej}</table></div>' if rej else ""
 
     srows = "".join(f'<tr><td><b>{s["symbol"]}</b></td><td>{s["last_price"]}</td><td class="{"up" if s["gap_pct"]>=0 else "dn"}">{s["gap_pct"]:+.2f}%</td><td><div class="bars"><i><b style="width:{min(100,s["atr_pct"]*10):.0f}%"></b></i></div> {s["atr_pct"]}%</td><td>{s["rsi14"]}</td><td class="{"up" if s["ret_5d_pct"]>=0 else "dn"}">{s["ret_5d_pct"]:+.2f}%</td></tr>' for s in L.get("shortlist", []))
     short = f'<div class="card" style="margin-top:14px"><div class="row"><h3>Shortlist the model saw</h3><span class="n">ranked by range and gap</span></div><table><tr><th>Stock</th><th>Last</th><th>Gap</th><th>Daily range (ATR)</th><th>RSI</th><th>5-day</th></tr>{srows}</table></div>'
