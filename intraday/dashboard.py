@@ -111,15 +111,15 @@ def fmt_usd(v): return f"{'-' if v < 0 else ''}${abs(v):,.2f}"
 
 CSS = """
 *{box-sizing:border-box}body{margin:0;font:14px/1.45 Inter,system-ui,Segoe UI,sans-serif;background:#cfd1d8;color:#12163a}
-.app{display:flex;min-height:100vh;max-width:1360px;margin:0 auto;background:#fff}
-.side{width:236px;background:#161b38;color:#aab0d0;padding:20px 14px;display:flex;flex-direction:column;flex-shrink:0}
+.app{display:flex;min-height:100vh;width:100%;background:#fff}
+.side{width:236px;position:sticky;top:0;height:100vh;align-self:flex-start;background:#161b38;color:#aab0d0;padding:20px 14px;display:flex;flex-direction:column;flex-shrink:0}
 .brand{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #262c50;margin-bottom:12px}.logo{width:38px;height:38px;border-radius:10px;background:#7c6cff;color:#fff;display:grid;place-items:center;font-weight:700}
 .brand b{color:#fff;display:block}.brand small{font-size:12px;color:#7f86ab}
 .nl{font-size:11px;letter-spacing:.08em;color:#6f769b;margin:14px 10px 6px}
 .side a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;color:#aab0d0;text-decoration:none;cursor:pointer;margin-bottom:2px}.side a:hover{background:#1e2447}
 .side a.on{background:#232a55;color:#8f83ff}.badge{margin-left:auto;background:#ff5a45;color:#fff;border-radius:99px;font-size:11px;padding:1px 7px}
 .sf{margin-top:auto;border-top:1px solid #262c50;padding:14px 8px 0;font-size:12px;color:#7f86ab}.sf b{color:#dfe2f5;display:block}
-.main{flex:1;padding:24px 28px;min-width:0}
+.main{flex:1;padding:24px clamp(20px,3vw,56px);min-width:0}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:24px;margin:0}
 .btn{background:#7c6cff;color:#fff;border:0;border-radius:10px;padding:10px 16px;font:600 14px inherit;cursor:pointer}
 .chips{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.chip{background:#f3f4f8;border-radius:10px;padding:8px 12px;font-size:13px;display:flex;gap:8px;align-items:center}
@@ -149,7 +149,7 @@ table{width:100%;border-collapse:collapse}th{text-align:left;color:#6b7194;font-
 .demo{background:#fff4d6;color:#8a6200;border-radius:10px;padding:10px 14px;margin-bottom:14px;font-weight:600}
 .warn{background:#fff4f2;border:1px solid #ffd5cf;color:#9b2c1f;border-radius:10px;padding:10px 14px;font-size:13px;margin-top:12px}
 .bars i{display:block;height:6px;border-radius:9px;background:#eceef4;position:relative;overflow:hidden;width:90px}.bars i b{position:absolute;left:0;top:0;bottom:0;background:#7c6cff}
-@media(max-width:900px){.app{flex-direction:column}.side{width:auto;flex-direction:row;flex-wrap:wrap;padding:10px;gap:4px;}.brand,.nl,.sf{display:none}.side a{padding:8px 10px}
+@media(max-width:900px){.app{flex-direction:column}.side{position:static;height:auto;width:auto;flex-direction:row;flex-wrap:wrap;padding:10px;gap:4px;}.brand,.nl,.sf{display:none}.side a{padding:8px 10px}
 .main{padding:16px 14px}.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.picks{grid-template-columns:1fr}}
 """
 
@@ -235,9 +235,10 @@ def main():
 <div class="sf"><b>Capital $1,000 fixed</b>Not financial advice.<br>Orders are always placed by you.</div>'''
 
     now = L.get("generated_utc", "-")
+    runtxt = (f'{L.get("session")} run, {now} UTC, model {L.get("model")}' if L.get("session") not in (None, "-") else "Waiting for the first run (6:30 PM IST)")
     banner = '<div class="demo">SAMPLE DATA for design review only. Nothing here is a real result.</div>' if is_demo else ""
     page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Intraday Desk</title><style>{CSS}</style></head><body><div class="app"><nav class="side">{side}</nav><main class="main">{banner}
-<div class="top"><h1>Dashboard</h1><span class="n">{E(str(L.get("session","-")))} run, {E(str(now))} UTC, model {E(str(L.get("model")))}</span></div><div class="chips">{chips}</div>
+<div class="top"><h1>Dashboard</h1><span class="n">{runtxt}</span></div><div class="chips">{chips}</div>
 <section class="view" id="v-overview"><div class="kpis">{kpis}</div>
 <div class="card" style="margin-top:14px"><h3>Today's market view</h3><p class="why">{E(str(L.get("market_view")))}</p></div>
 <div class="grid"><div class="card"><div class="row"><h3>Paper equity curve</h3><span class="n">daily, after fees</span></div>{chart}</div>
