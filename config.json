@@ -1,0 +1,12 @@
+{
+  "capital_usd": 1000,
+  "risk_per_trade_pct": 1.0,
+  "max_trades_per_day": 3,
+  "max_position_pct": 50,
+  "min_reward_risk_t1": 1.5,
+  "long_only": true,
+  "broker": {"name": "INDmoney Plan B", "fee_pct": 0.10, "fee_min_usd": 0.60, "fee_max_usd": 10.0, "sell_reg_pct": 0.003, "slippage_pct": 0.05},
+  "llm": {"provider": "gemini", "model_env": "GEMINI_MODEL", "default_model": "gemini-4-hydrogen"},
+  "universe": ["AAPL","MSFT","NVDA","AMD","TSLA","META","AMZN","GOOGL","NFLX","AVGO","MU","SMCI","COIN","PLTR","UBER","SHOP","CRM","ORCL","INTC","BA","JPM","BAC","XOM","SPY","QQQ"],
+  "shortlist_size": 8
+}
