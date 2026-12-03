@@ -1,27 +1,27 @@
 {
- "session": "premarket",
- "generated_utc": "2026-12-03T14:49+00:00",
+ "session": "open",
+ "generated_utc": "2026-12-03T15:33+00:00",
  "capital_usd": 1000,
  "market_context": {
   "SPY": {
-   "last": 734.34,
-   "day_chg_pct": -0.61
+   "last": 736.63,
+   "day_chg_pct": -0.3
   },
   "QQQ": {
-   "last": 665.72,
-   "day_chg_pct": -0.08
+   "last": 669.58,
+   "day_chg_pct": 0.5
   },
   "^VIX": {
-   "last": 19.92,
-   "day_chg_pct": 8.38
+   "last": 19.7,
+   "day_chg_pct": 7.18
   }
  },
  "shortlist": [
   {
    "symbol": "CRM",
    "prev_close": 192.37,
-   "last_price": 170.26,
-   "gap_pct": -11.49,
+   "last_price": 173.2,
+   "gap_pct": -9.97,
    "atr14": 8.17,
    "atr_pct": 4.25,
    "rsi14": 29.7,
@@ -37,8 +37,8 @@
   {
    "symbol": "COIN",
    "prev_close": 108.1,
-   "last_price": 97.68,
-   "gap_pct": -9.63,
+   "last_price": 99.39,
+   "gap_pct": -8.06,
    "atr14": 7.31,
    "atr_pct": 6.76,
    "rsi14": 27.5,
@@ -54,8 +54,8 @@
   {
    "symbol": "AMD",
    "prev_close": 457.75,
-   "last_price": 474.67,
-   "gap_pct": 3.7,
+   "last_price": 477.89,
+   "gap_pct": 4.4,
    "atr14": 43.91,
    "atr_pct": 9.59,
    "rsi14": 37.7,
@@ -69,44 +69,10 @@
    "ret_20d_pct": -5.4
   },
   {
-   "symbol": "MU",
-   "prev_close": 719.51,
-   "last_price": 739.5,
-   "gap_pct": 2.78,
-   "atr14": 66.43,
-   "atr_pct": 9.23,
-   "rsi14": 42.1,
-   "sma20": 706.84,
-   "sma50": 868.58,
-   "avg_vol20": 38745920,
-   "dollar_vol_m": 27878.1,
-   "prev_high": 759.72,
-   "prev_low": 712.93,
-   "ret_5d_pct": 14.25,
-   "ret_20d_pct": -15.86
-  },
-  {
-   "symbol": "NVDA",
-   "prev_close": 151.72,
-   "last_price": 147.68,
-   "gap_pct": -2.66,
-   "atr14": 14.18,
-   "atr_pct": 9.35,
-   "rsi14": 40.5,
-   "sma20": 161.7,
-   "sma50": 197.93,
-   "avg_vol20": 373421220,
-   "dollar_vol_m": 56655.5,
-   "prev_high": 153.43,
-   "prev_low": 149.22,
-   "ret_5d_pct": -2.36,
-   "ret_20d_pct": -26.6
-  },
-  {
    "symbol": "SMCI",
    "prev_close": 25.58,
-   "last_price": 26.19,
-   "gap_pct": 2.38,
+   "last_price": 26.5,
+   "gap_pct": 3.6,
    "atr14": 2.19,
    "atr_pct": 8.54,
    "rsi14": 35.8,
@@ -120,10 +86,44 @@
    "ret_20d_pct": -18.51
   },
   {
+   "symbol": "INTC",
+   "prev_close": 60.5,
+   "last_price": 62.58,
+   "gap_pct": 3.45,
+   "atr14": 4.45,
+   "atr_pct": 7.36,
+   "rsi14": 47.3,
+   "sma20": 57.43,
+   "sma50": 83.23,
+   "avg_vol20": 132944765,
+   "dollar_vol_m": 8043.2,
+   "prev_high": 61.74,
+   "prev_low": 58.82,
+   "ret_5d_pct": 10.4,
+   "ret_20d_pct": -0.08
+  },
+  {
+   "symbol": "NVDA",
+   "prev_close": 151.72,
+   "last_price": 148.9,
+   "gap_pct": -1.86,
+   "atr14": 14.18,
+   "atr_pct": 9.35,
+   "rsi14": 40.5,
+   "sma20": 161.7,
+   "sma50": 197.93,
+   "avg_vol20": 373421220,
+   "dollar_vol_m": 56655.5,
+   "prev_high": 153.43,
+   "prev_low": 149.22,
+   "ret_5d_pct": -2.36,
+   "ret_20d_pct": -26.6
+  },
+  {
    "symbol": "SHOP",
    "prev_close": 142.56,
-   "last_price": 138.62,
-   "gap_pct": -2.76,
+   "last_price": 139.27,
+   "gap_pct": -2.3,
    "atr14": 8.43,
    "atr_pct": 5.92,
    "rsi14": 44.4,
@@ -139,8 +139,8 @@
   {
    "symbol": "ORCL",
    "prev_close": 107.19,
-   "last_price": 104.84,
-   "gap_pct": -2.19,
+   "last_price": 105.43,
+   "gap_pct": -1.64,
    "atr14": 7.21,
    "atr_pct": 6.72,
    "rsi14": 32.1,
@@ -156,22 +156,26 @@
  ],
  "paper_only": true,
  "model": "gemini-3.5-flash-lite",
- "market_view": "The market is showing mild risk-off sentiment with SPY down 0.61% and VIX rising 8.38% to 19.92, while QQQ is relatively flat at -0.08%. Given the elevated VIX and several large gap-downs in growth/crypto names, setups for long-only intraday trading require caution, focusing on strong relative momentum names that are showing positive gaps.",
- "no_trade": true,
- "picks": [],
- "rejected": [
-  [
-   "AMD",
-   "t1 reward/risk too low",
-   {
-    "entry": 474.67,
-    "sl1": 452.67,
-    "sl2": 435.0,
-    "t1": 515.0,
-    "t2": 545.0,
-    "rr_t1": 1.02,
-    "rr_t2": 1.77
-   }
-  ]
- ]
+ "market_view": "Mixed market with QQQ gaining 0.5% while SPY slips 0.3% and VIX rises 7.18% to 19.7, indicating cautious sentiment. Several stocks show large gaps and high ATR, creating selective intraday long opportunities.",
+ "no_trade": false,
+ "picks": [
+  {
+   "symbol": "SMCI",
+   "entry": 26.5,
+   "sl1": 25.5,
+   "sl2": 24.8,
+   "t1": 29.5,
+   "t2": 31.0,
+   "confidence": 65,
+   "reason": "SMCI is trading near 26.50 following a 3.6% gap up and strong 5-day momentum of 13.09%. With an ATR of 2.19, a tight stop below yesterday's low provides a controlled risk profile well within our capital limits. The RSI at 35.8 suggests room for a continuation bounce off the short-term moving average.",
+   "risk": "A sudden break below the 24.80 hard stop or a sharp reversal in high-beta tech sentiment invalidates the long thesis.",
+   "shares": 5,
+   "notional": 132.5,
+   "max_loss_net": -9.83,
+   "gain_t1_net": 13.66,
+   "gain_t2_net": 21.15,
+   "gain_t2_pct_of_capital": 2.12
+  }
+ ],
+ "rejected": []
 }
