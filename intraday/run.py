@@ -34,7 +34,9 @@ def gather(cfg):
 def main():
     session = sys.argv[1] if len(sys.argv) > 1 else "premarket"
     cfg = load_cfg()
-    feats = sorted(gather(cfg), key=F.shortlist_score, reverse=True)
+    max_px = cfg["capital_usd"] * cfg["max_position_pct"] / 100   # one share must fit the position cap
+    feats = [f for f in gather(cfg) if f["last_price"] <= max_px]
+    feats = sorted(feats, key=F.shortlist_score, reverse=True)
     feats = [f for f in feats if F.shortlist_score(f) > 0][: cfg["shortlist_size"]]
     ctx = market_context()
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
