@@ -11,7 +11,7 @@ on:
     - cron: "33 21 * * 1-5"   # after close: score paper trades
   workflow_dispatch:
     inputs:
-      session: {description: "premarket | open | evaluate", default: premarket}
+      session: {description: "premarket | open | evaluate | auto", default: premarket}
 permissions: {contents: write}
 jobs:
   run:
@@ -27,6 +27,8 @@ jobs:
           import os, datetime as dt
           from zoneinfo import ZoneInfo
           sess = os.environ.get("IN_SESSION") or ""
+          if sess == "auto": sess = ""   # pinger sends auto: use the time window and dedupe
+          auto = not sess
           now = dt.datetime.now(dt.timezone.utc)
           ny = now.astimezone(ZoneInfo("America/New_York"))
           if not sess:
@@ -35,7 +37,7 @@ jobs:
               elif 9*60+30 <= mins < 10*60+30: sess = "open"
               elif mins >= 16*60+15: sess = "evaluate"
               else: sess = "skip"
-          if not os.environ.get("IN_SESSION") and sess in ("premarket", "open"):
+          if auto and sess in ("premarket", "open"):
               import json
               try:
                   prev = json.load(open("data/latest_%s.json" % sess))
