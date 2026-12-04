@@ -1,27 +1,27 @@
 {
- "session": "premarket",
- "generated_utc": "2026-12-04T10:44+00:00",
+ "session": "open",
+ "generated_utc": "2026-12-04T15:05+00:00",
  "capital_usd": 1000,
  "market_context": {
   "SPY": {
-   "last": 739.18,
-   "day_chg_pct": 0.04
+   "last": 730.69,
+   "day_chg_pct": -1.15
   },
   "QQQ": {
-   "last": 672.16,
-   "day_chg_pct": 0.89
+   "last": 655.68,
+   "day_chg_pct": -2.45
   },
   "^VIX": {
-   "last": 20.52,
-   "day_chg_pct": 11.16
+   "last": 21.15,
+   "day_chg_pct": 14.57
   }
  },
  "shortlist": [
   {
    "symbol": "AMD",
    "prev_close": 490.43,
-   "last_price": 460.32,
-   "gap_pct": -6.14,
+   "last_price": 446.73,
+   "gap_pct": -8.91,
    "atr14": 43.48,
    "atr_pct": 8.87,
    "rsi14": 37.7,
@@ -35,27 +35,10 @@
    "ret_20d_pct": 0.34
   },
   {
-   "symbol": "ORCL",
-   "prev_close": 107.69,
-   "last_price": 102.19,
-   "gap_pct": -5.11,
-   "atr14": 7.17,
-   "atr_pct": 6.66,
-   "rsi14": 33.4,
-   "sma20": 113.92,
-   "sma50": 126.14,
-   "avg_vol20": 30292635,
-   "dollar_vol_m": 3262.2,
-   "prev_high": 110.13,
-   "prev_low": 104.59,
-   "ret_5d_pct": 3.67,
-   "ret_20d_pct": -12.96
-  },
-  {
    "symbol": "NVDA",
    "prev_close": 150.57,
-   "last_price": 144.88,
-   "gap_pct": -3.78,
+   "last_price": 138.39,
+   "gap_pct": -8.09,
    "atr14": 12.85,
    "atr_pct": 8.53,
    "rsi14": 42.9,
@@ -71,8 +54,8 @@
   {
    "symbol": "INTC",
    "prev_close": 63.06,
-   "last_price": 60.07,
-   "gap_pct": -4.75,
+   "last_price": 58.32,
+   "gap_pct": -7.52,
    "atr14": 4.46,
    "atr_pct": 7.07,
    "rsi14": 52.4,
@@ -86,10 +69,27 @@
    "ret_20d_pct": 8.22
   },
   {
+   "symbol": "ORCL",
+   "prev_close": 107.69,
+   "last_price": 99.72,
+   "gap_pct": -7.4,
+   "atr14": 7.17,
+   "atr_pct": 6.66,
+   "rsi14": 33.4,
+   "sma20": 113.92,
+   "sma50": 126.14,
+   "avg_vol20": 30292635,
+   "dollar_vol_m": 3262.2,
+   "prev_high": 110.13,
+   "prev_low": 104.59,
+   "ret_5d_pct": 3.67,
+   "ret_20d_pct": -12.96
+  },
+  {
    "symbol": "SMCI",
    "prev_close": 25.93,
-   "last_price": 24.95,
-   "gap_pct": -3.78,
+   "last_price": 24.18,
+   "gap_pct": -6.75,
    "atr14": 1.95,
    "atr_pct": 7.5,
    "rsi14": 46.2,
@@ -105,8 +105,8 @@
   {
    "symbol": "AVGO",
    "prev_close": 344.08,
-   "last_price": 329.86,
-   "gap_pct": -4.13,
+   "last_price": 317.5,
+   "gap_pct": -7.72,
    "atr14": 19.55,
    "atr_pct": 5.68,
    "rsi14": 44.0,
@@ -120,27 +120,10 @@
    "ret_20d_pct": 5.71
   },
   {
-   "symbol": "SHOP",
-   "prev_close": 140.92,
-   "last_price": 137.21,
-   "gap_pct": -2.63,
-   "atr14": 8.36,
-   "atr_pct": 5.93,
-   "rsi14": 45.1,
-   "sma20": 141.11,
-   "sma50": 153.75,
-   "avg_vol20": 7264990,
-   "dollar_vol_m": 1023.8,
-   "prev_high": 142.57,
-   "prev_low": 137.53,
-   "ret_5d_pct": 5.64,
-   "ret_20d_pct": -7.91
-  },
-  {
    "symbol": "COIN",
    "prev_close": 97.38,
-   "last_price": 96.6,
-   "gap_pct": -0.8,
+   "last_price": 93.67,
+   "gap_pct": -3.81,
    "atr14": 7.74,
    "atr_pct": 7.95,
    "rsi14": 25.4,
@@ -152,11 +135,28 @@
    "prev_low": 95.43,
    "ret_5d_pct": -6.11,
    "ret_20d_pct": -35.72
+  },
+  {
+   "symbol": "TSLA",
+   "prev_close": 424.76,
+   "last_price": 410.37,
+   "gap_pct": -3.39,
+   "atr14": 19.34,
+   "atr_pct": 4.55,
+   "rsi14": 59.2,
+   "sma20": 386.99,
+   "sma50": 381.62,
+   "avg_vol20": 34422185,
+   "dollar_vol_m": 14621.2,
+   "prev_high": 430.5,
+   "prev_low": 418.08,
+   "ret_5d_pct": 11.74,
+   "ret_20d_pct": 10.27
   }
  ],
  "paper_only": true,
- "model": "gemini-3.6-flash",
- "market_view": "VIX spiked 11.16% to 20.52 while major tech equities face widespread premarket gap-downs (AMD -6.14%, ORCL -5.11%, INTC -4.75%, AVGO -4.13%). Long setups carry excessive risk of continuation selling under high volatility, warranting cash preservation.",
+ "model": "gemini-4-hydrogen",
+ "market_view": "Broad risk-off open with SPY down 1.15% at 730.69, QQQ down 2.45% at 655.68, and VIX spiking 14.57% to 21.15. All eight candidates are gapping down sharply between -3.39% and -8.91%, with semiconductors and software taking severe opening pressure and most names trading below their 20-day and 50-day SMAs. For a long-only intraday account, stepping aside at the open avoids catching falling knives until price action stabilizes.",
  "no_trade": true,
  "picks": [],
  "rejected": []
