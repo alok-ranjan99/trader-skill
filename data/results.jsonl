@@ -1,2 +1,5 @@
 {"date_ny": "2026-12-07", "session": "premarket", "symbol": "SHOP", "model": "gemini-3.6-flash", "outcome": "EOD", "net_pnl_usd": -1.32}
 {"date_ny": "2026-12-08", "session": "open", "symbol": "PLTR", "model": "gemini-4-hydrogen", "outcome": "EOD", "net_pnl_usd": -1.28}
+{"date_ny": "2026-12-09", "session": "premarket", "symbol": "COIN", "model": "gemini-3.6-flash", "outcome": "T1", "net_pnl_usd": 9.98}
+{"date_ny": "2026-12-09", "session": "premarket", "symbol": "NVDA", "model": "gemini-3.6-flash", "outcome": "SL1", "net_pnl_usd": -4.19}
+{"date_ny": "2026-12-09", "session": "open", "symbol": "COIN", "model": "gemini-3.6-flash", "outcome": "SL1", "net_pnl_usd": -5.44}
