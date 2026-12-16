@@ -3,3 +3,9 @@
 {"date_ny": "2026-12-09", "session": "premarket", "symbol": "COIN", "model": "gemini-3.6-flash", "outcome": "T1", "net_pnl_usd": 9.98}
 {"date_ny": "2026-12-09", "session": "premarket", "symbol": "NVDA", "model": "gemini-3.6-flash", "outcome": "SL1", "net_pnl_usd": -4.19}
 {"date_ny": "2026-12-09", "session": "open", "symbol": "COIN", "model": "gemini-3.6-flash", "outcome": "SL1", "net_pnl_usd": -5.44}
+{"date_ny": "2026-12-10", "session": "premarket", "symbol": "AVGO", "model": "gemini-3.6-flash", "outcome": "T1", "net_pnl_usd": 12.71}
+{"date_ny": "2026-12-10", "session": "open", "symbol": "ORCL", "model": "gemini-3.6-flash", "outcome": "SL1", "net_pnl_usd": -4.71}
+{"date_ny": "2026-12-10", "session": "open", "symbol": "AVGO", "model": "gemini-3.6-flash", "outcome": "SL1", "net_pnl_usd": -6.85}
+{"date_ny": "2026-12-15", "session": "premarket", "symbol": "AVGO", "model": "gemini-3.6-flash", "outcome": "SL1", "net_pnl_usd": -6.35}
+{"date_ny": "2026-12-15", "session": "open", "symbol": "ORCL", "model": "gemini-3.5-flash-lite", "outcome": "SL2", "net_pnl_usd": -7.03}
+{"date_ny": "2026-12-16", "session": "premarket", "symbol": "ORCL", "model": "gemini-3.6-flash", "outcome": "SL1", "net_pnl_usd": -7.28}
