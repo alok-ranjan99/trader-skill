@@ -1,44 +1,27 @@
 {
- "session": "premarket",
- "generated_utc": "2026-12-28T13:07+00:00",
+ "session": "open",
+ "generated_utc": "2026-12-28T14:37+00:00",
  "capital_usd": 1000,
  "market_context": {
   "SPY": {
-   "last": 740.23,
-   "day_chg_pct": 0.79
+   "last": 735.78,
+   "day_chg_pct": -0.6
   },
   "QQQ": {
-   "last": 680.84,
-   "day_chg_pct": 0.53
+   "last": 674.46,
+   "day_chg_pct": -0.94
   },
   "^VIX": {
-   "last": 17.15,
-   "day_chg_pct": 15.72
+   "last": 16.83,
+   "day_chg_pct": 13.56
   }
  },
  "shortlist": [
   {
-   "symbol": "SMCI",
-   "prev_close": 27.68,
-   "last_price": 26.03,
-   "gap_pct": -5.96,
-   "atr14": 1.57,
-   "atr_pct": 5.67,
-   "rsi14": 61.2,
-   "sma20": 24.34,
-   "sma50": 27.37,
-   "avg_vol20": 30414830,
-   "dollar_vol_m": 841.9,
-   "prev_high": 28.3,
-   "prev_low": 27.26,
-   "ret_5d_pct": 8.81,
-   "ret_20d_pct": 18.75
-  },
-  {
    "symbol": "COIN",
    "prev_close": 101.72,
-   "last_price": 97.48,
-   "gap_pct": -4.17,
+   "last_price": 97.55,
+   "gap_pct": -4.1,
    "atr14": 6.09,
    "atr_pct": 5.99,
    "rsi14": 60.0,
@@ -52,10 +35,27 @@
    "ret_20d_pct": -1.93
   },
   {
+   "symbol": "SMCI",
+   "prev_close": 27.68,
+   "last_price": 26.75,
+   "gap_pct": -3.35,
+   "atr14": 1.57,
+   "atr_pct": 5.67,
+   "rsi14": 61.2,
+   "sma20": 24.34,
+   "sma50": 27.37,
+   "avg_vol20": 30414830,
+   "dollar_vol_m": 841.9,
+   "prev_high": 28.3,
+   "prev_low": 27.26,
+   "ret_5d_pct": 8.81,
+   "ret_20d_pct": 18.75
+  },
+  {
    "symbol": "AMD",
    "prev_close": 481.1,
-   "last_price": 468.0,
-   "gap_pct": -2.72,
+   "last_price": 471.64,
+   "gap_pct": -1.97,
    "atr14": 29.77,
    "atr_pct": 6.19,
    "rsi14": 55.6,
@@ -69,27 +69,27 @@
    "ret_20d_pct": 18.49
   },
   {
-   "symbol": "INTC",
-   "prev_close": 57.07,
-   "last_price": 55.42,
-   "gap_pct": -2.89,
-   "atr14": 3.2,
-   "atr_pct": 5.6,
-   "rsi14": 47.3,
-   "sma20": 57.15,
-   "sma50": 64.89,
-   "avg_vol20": 92359980,
-   "dollar_vol_m": 5271.0,
-   "prev_high": 58.18,
-   "prev_low": 56.53,
-   "ret_5d_pct": -2.59,
-   "ret_20d_pct": 4.77
+   "symbol": "SHOP",
+   "prev_close": 179.99,
+   "last_price": 175.33,
+   "gap_pct": -2.59,
+   "atr14": 9.11,
+   "atr_pct": 5.06,
+   "rsi14": 82.1,
+   "sma20": 157.28,
+   "sma50": 154.95,
+   "avg_vol20": 17464985,
+   "dollar_vol_m": 3143.5,
+   "prev_high": 184.5,
+   "prev_low": 178.51,
+   "ret_5d_pct": 8.02,
+   "ret_20d_pct": 34.93
   },
   {
    "symbol": "ORCL",
    "prev_close": 120.04,
-   "last_price": 116.18,
-   "gap_pct": -3.22,
+   "last_price": 116.68,
+   "gap_pct": -2.79,
    "atr14": 5.65,
    "atr_pct": 4.7,
    "rsi14": 78.5,
@@ -105,8 +105,8 @@
   {
    "symbol": "NVDA",
    "prev_close": 141.83,
-   "last_price": 138.67,
-   "gap_pct": -2.23,
+   "last_price": 138.18,
+   "gap_pct": -2.58,
    "atr14": 7.06,
    "atr_pct": 4.98,
    "rsi14": 52.3,
@@ -120,10 +120,27 @@
    "ret_20d_pct": -5.0
   },
   {
+   "symbol": "INTC",
+   "prev_close": 57.07,
+   "last_price": 56.62,
+   "gap_pct": -0.78,
+   "atr14": 3.2,
+   "atr_pct": 5.6,
+   "rsi14": 47.3,
+   "sma20": 57.15,
+   "sma50": 64.89,
+   "avg_vol20": 92359980,
+   "dollar_vol_m": 5271.0,
+   "prev_high": 58.18,
+   "prev_low": 56.53,
+   "ret_5d_pct": -2.59,
+   "ret_20d_pct": 4.77
+  },
+  {
    "symbol": "TSLA",
    "prev_close": 393.52,
-   "last_price": 386.05,
-   "gap_pct": -1.9,
+   "last_price": 387.73,
+   "gap_pct": -1.47,
    "atr14": 17.21,
    "atr_pct": 4.37,
    "rsi14": 42.8,
@@ -135,28 +152,11 @@
    "prev_low": 393.0,
    "ret_5d_pct": 4.65,
    "ret_20d_pct": 3.52
-  },
-  {
-   "symbol": "SHOP",
-   "prev_close": 179.99,
-   "last_price": 177.7,
-   "gap_pct": -1.27,
-   "atr14": 9.11,
-   "atr_pct": 5.06,
-   "rsi14": 82.1,
-   "sma20": 157.28,
-   "sma50": 154.95,
-   "avg_vol20": 17464985,
-   "dollar_vol_m": 3143.5,
-   "prev_high": 184.5,
-   "prev_low": 178.51,
-   "ret_5d_pct": 8.02,
-   "ret_20d_pct": 34.93
   }
  ],
  "paper_only": true,
- "model": "gemini-3.5-flash-lite",
- "market_view": "Broad market indices SPY (+0.79%) and QQQ (+0.53%) are modestly positive, but the VIX is spiking up 15.72% to 17.15, and all candidate stocks are showing premarket gaps down ranging from -1.27% to -5.96%. Given the combination of rising volatility and widespread premarket weakness in individual equities, long setups carry excessive downside risk.",
+ "model": "gemini-3.6-flash",
+ "market_view": "Broad market risk-off sentiment with SPY down -0.60%, QQQ falling -0.94%, and VIX surging 13.56% to 16.83. All candidate stocks are gapping down at the open, making intraday long entries high-risk falling knives.",
  "no_trade": true,
  "picks": [],
  "rejected": []
