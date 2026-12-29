@@ -16,3 +16,4 @@
 {"date_ny": "2026-12-17", "session": "open", "symbol": "SMCI", "model": "gemini-3.6-flash", "outcome": "EOD", "net_pnl_usd": 11.04}
 {"date_ny": "2026-12-24", "session": "premarket", "symbol": "ORCL", "model": "gemini-4-hydrogen", "outcome": "NO_FILL", "net_pnl_usd": 0.0}
 {"date_ny": "2026-12-24", "session": "open", "symbol": "ORCL", "model": "gemini-4-hydrogen", "outcome": "EOD", "net_pnl_usd": -2.33}
+{"date_ny": "2026-12-29", "session": "open", "symbol": "SMCI", "model": "gemini-3.5-flash-lite", "outcome": "SL1", "net_pnl_usd": -8.29}
