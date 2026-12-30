@@ -1,27 +1,27 @@
 {
- "session": "premarket",
- "generated_utc": "2026-12-30T13:07+00:00",
+ "session": "open",
+ "generated_utc": "2026-12-30T14:37+00:00",
  "capital_usd": 1000,
  "market_context": {
   "SPY": {
-   "last": 736.27,
-   "day_chg_pct": -0.31
+   "last": 736.17,
+   "day_chg_pct": -0.01
   },
   "QQQ": {
-   "last": 674.72,
-   "day_chg_pct": -0.58
+   "last": 675.24,
+   "day_chg_pct": 0.08
   },
   "^VIX": {
-   "last": 15.51,
-   "day_chg_pct": -0.26
+   "last": 15.63,
+   "day_chg_pct": 0.51
   }
  },
  "shortlist": [
   {
    "symbol": "AMD",
    "prev_close": 476.95,
-   "last_price": 482.6,
-   "gap_pct": 1.18,
+   "last_price": 481.32,
+   "gap_pct": 0.92,
    "atr14": 28.06,
    "atr_pct": 5.88,
    "rsi14": 61.9,
@@ -35,10 +35,27 @@
    "ret_20d_pct": 11.49
   },
   {
+   "symbol": "NVDA",
+   "prev_close": 140.11,
+   "last_price": 138.15,
+   "gap_pct": -1.4,
+   "atr14": 6.48,
+   "atr_pct": 4.63,
+   "rsi14": 58.9,
+   "sma20": 136.53,
+   "sma50": 164.22,
+   "avg_vol20": 253640060,
+   "dollar_vol_m": 35537.5,
+   "prev_high": 143.15,
+   "prev_low": 139.33,
+   "ret_5d_pct": -0.94,
+   "ret_20d_pct": -8.15
+  },
+  {
    "symbol": "COIN",
    "prev_close": 96.4,
-   "last_price": 97.22,
-   "gap_pct": 0.85,
+   "last_price": 96.81,
+   "gap_pct": 0.42,
    "atr14": 5.73,
    "atr_pct": 5.94,
    "rsi14": 47.7,
@@ -54,8 +71,8 @@
   {
    "symbol": "SMCI",
    "prev_close": 26.34,
-   "last_price": 26.6,
-   "gap_pct": 0.99,
+   "last_price": 26.21,
+   "gap_pct": -0.49,
    "atr14": 1.41,
    "atr_pct": 5.36,
    "rsi14": 65.2,
@@ -69,10 +86,27 @@
    "ret_20d_pct": 10.77
   },
   {
+   "symbol": "TSLA",
+   "prev_close": 384.24,
+   "last_price": 389.04,
+   "gap_pct": 1.25,
+   "atr14": 13.72,
+   "atr_pct": 3.57,
+   "rsi14": 62.0,
+   "sma20": 383.32,
+   "sma50": 384.03,
+   "avg_vol20": 31988830,
+   "dollar_vol_m": 12291.4,
+   "prev_high": 389.6,
+   "prev_low": 382.97,
+   "ret_5d_pct": -1.86,
+   "ret_20d_pct": -7.13
+  },
+  {
    "symbol": "INTC",
    "prev_close": 57.5,
-   "last_price": 58.1,
-   "gap_pct": 1.04,
+   "last_price": 57.53,
+   "gap_pct": 0.05,
    "atr14": 3.02,
    "atr_pct": 5.26,
    "rsi14": 54.2,
@@ -86,44 +120,10 @@
    "ret_20d_pct": -2.87
   },
   {
-   "symbol": "AVGO",
-   "prev_close": 397.98,
-   "last_price": 403.63,
-   "gap_pct": 1.42,
-   "atr14": 16.86,
-   "atr_pct": 4.24,
-   "rsi14": 83.6,
-   "sma20": 359.16,
-   "sma50": 340.69,
-   "avg_vol20": 32603080,
-   "dollar_vol_m": 12975.4,
-   "prev_high": 405.65,
-   "prev_low": 397.5,
-   "ret_5d_pct": -0.45,
-   "ret_20d_pct": 22.72
-  },
-  {
-   "symbol": "ORCL",
-   "prev_close": 115.26,
-   "last_price": 116.22,
-   "gap_pct": 0.83,
-   "atr14": 5.61,
-   "atr_pct": 4.86,
-   "rsi14": 73.1,
-   "sma20": 108.83,
-   "sma50": 116.26,
-   "avg_vol20": 36465770,
-   "dollar_vol_m": 4203.0,
-   "prev_high": 118.97,
-   "prev_low": 114.79,
-   "ret_5d_pct": -4.73,
-   "ret_20d_pct": 4.36
-  },
-  {
    "symbol": "SHOP",
    "prev_close": 177.28,
-   "last_price": 178.4,
-   "gap_pct": 0.63,
+   "last_price": 177.82,
+   "gap_pct": 0.3,
    "atr14": 8.57,
    "atr_pct": 4.83,
    "rsi14": 72.9,
@@ -137,27 +137,41 @@
    "ret_20d_pct": 29.53
   },
   {
-   "symbol": "NVDA",
-   "prev_close": 140.11,
-   "last_price": 140.65,
-   "gap_pct": 0.38,
-   "atr14": 6.48,
-   "atr_pct": 4.63,
-   "rsi14": 58.9,
-   "sma20": 136.53,
-   "sma50": 164.22,
-   "avg_vol20": 253640060,
-   "dollar_vol_m": 35537.5,
-   "prev_high": 143.15,
-   "prev_low": 139.33,
-   "ret_5d_pct": -0.94,
-   "ret_20d_pct": -8.15
+   "symbol": "PLTR",
+   "prev_close": 208.53,
+   "last_price": 210.78,
+   "gap_pct": 1.08,
+   "atr14": 7.22,
+   "atr_pct": 3.46,
+   "rsi14": 72.2,
+   "sma20": 190.76,
+   "sma50": 181.16,
+   "avg_vol20": 18044410,
+   "dollar_vol_m": 3762.8,
+   "prev_high": 209.92,
+   "prev_low": 206.84,
+   "ret_5d_pct": 0.72,
+   "ret_20d_pct": 23.84
   }
  ],
  "paper_only": true,
- "model": "gemini-3.6-flash",
- "market_view": "Premarket indices are displaying broad weakness with SPY down 0.31% and QQQ down 0.58%. Long setups are constrained by overbought conditions on relative strength leaders (AVGO RSI 83.6, ORCL RSI 73.1, SHOP RSI 72.9) and key overhead 50-day SMA resistance on potential recovery plays (SMCI, INTC, NVDA). Preserving capital is optimal given weak broad-market alignment for same-day long positions.",
+ "model": "gemini-3.5-flash-lite",
+ "market_view": "The market is showing minor mixed moves with SPY down -0.01% and QQQ up 0.08% while the VIX ticks up slightly to 15.63. Several tech and growth names are gapping up modestly, but strict account risk limits of $10 max risk per trade and share price affordability restrict most high-priced candidates.",
  "no_trade": true,
  "picks": [],
- "rejected": []
+ "rejected": [
+  [
+   "SMCI",
+   "t1 reward/risk too low",
+   {
+    "entry": 26.25,
+    "sl1": 25.5,
+    "sl2": 25.2,
+    "t1": 27.8,
+    "t2": 28.5,
+    "rr_t1": 1.48,
+    "rr_t2": 2.14
+   }
+  ]
+ ]
 }
