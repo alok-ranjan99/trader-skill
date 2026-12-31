@@ -1,27 +1,27 @@
 {
- "session": "premarket",
- "generated_utc": "2026-12-31T13:07+00:00",
+ "session": "open",
+ "generated_utc": "2026-12-31T14:37+00:00",
  "capital_usd": 1000,
  "market_context": {
   "SPY": {
-   "last": 729.61,
-   "day_chg_pct": -0.9
+   "last": 726.2,
+   "day_chg_pct": -0.47
   },
   "QQQ": {
-   "last": 669.63,
-   "day_chg_pct": -0.75
+   "last": 665.72,
+   "day_chg_pct": -0.58
   },
   "^VIX": {
-   "last": 18.01,
-   "day_chg_pct": 7.07
+   "last": 17.58,
+   "day_chg_pct": 4.52
   }
  },
  "shortlist": [
   {
    "symbol": "COIN",
    "prev_close": 93.3,
-   "last_price": 96.82,
-   "gap_pct": 3.77,
+   "last_price": 97.76,
+   "gap_pct": 4.78,
    "atr14": 5.23,
    "atr_pct": 5.6,
    "rsi14": 34.1,
@@ -35,10 +35,27 @@
    "ret_20d_pct": -14.86
   },
   {
+   "symbol": "SHOP",
+   "prev_close": 176.06,
+   "last_price": 171.22,
+   "gap_pct": -2.75,
+   "atr14": 8.49,
+   "atr_pct": 4.82,
+   "rsi14": 69.8,
+   "sma20": 162.72,
+   "sma50": 155.14,
+   "avg_vol20": 16964945,
+   "dollar_vol_m": 2986.8,
+   "prev_high": 180.43,
+   "prev_low": 174.41,
+   "ret_5d_pct": 0.03,
+   "ret_20d_pct": 24.97
+  },
+  {
    "symbol": "AMD",
    "prev_close": 473.05,
-   "last_price": 465.72,
-   "gap_pct": -1.55,
+   "last_price": 468.42,
+   "gap_pct": -0.98,
    "atr14": 27.73,
    "atr_pct": 5.86,
    "rsi14": 57.7,
@@ -54,8 +71,8 @@
   {
    "symbol": "SMCI",
    "prev_close": 26.07,
-   "last_price": 25.66,
-   "gap_pct": -1.57,
+   "last_price": 25.8,
+   "gap_pct": -1.05,
    "atr14": 1.35,
    "atr_pct": 5.17,
    "rsi14": 59.2,
@@ -71,8 +88,8 @@
   {
    "symbol": "INTC",
    "prev_close": 56.57,
-   "last_price": 55.81,
-   "gap_pct": -1.34,
+   "last_price": 56.01,
+   "gap_pct": -0.99,
    "atr14": 2.95,
    "atr_pct": 5.22,
    "rsi14": 48.0,
@@ -86,44 +103,10 @@
    "ret_20d_pct": -9.55
   },
   {
-   "symbol": "SHOP",
-   "prev_close": 176.06,
-   "last_price": 173.54,
-   "gap_pct": -1.43,
-   "atr14": 8.49,
-   "atr_pct": 4.82,
-   "rsi14": 69.8,
-   "sma20": 162.72,
-   "sma50": 155.14,
-   "avg_vol20": 16964945,
-   "dollar_vol_m": 2986.8,
-   "prev_high": 180.43,
-   "prev_low": 174.41,
-   "ret_5d_pct": 0.03,
-   "ret_20d_pct": 24.97
-  },
-  {
-   "symbol": "NVDA",
-   "prev_close": 136.67,
-   "last_price": 134.87,
-   "gap_pct": -1.32,
-   "atr14": 6.45,
-   "atr_pct": 4.72,
-   "rsi14": 53.3,
-   "sma20": 135.53,
-   "sma50": 162.61,
-   "avg_vol20": 249875125,
-   "dollar_vol_m": 34150.4,
-   "prev_high": 140.48,
-   "prev_low": 135.24,
-   "ret_5d_pct": 1.29,
-   "ret_20d_pct": -12.77
-  },
-  {
    "symbol": "ORCL",
    "prev_close": 113.42,
-   "last_price": 112.25,
-   "gap_pct": -1.03,
+   "last_price": 112.67,
+   "gap_pct": -0.66,
    "atr14": 5.72,
    "atr_pct": 5.04,
    "rsi14": 68.1,
@@ -139,8 +122,8 @@
   {
    "symbol": "AVGO",
    "prev_close": 393.69,
-   "last_price": 387.91,
-   "gap_pct": -1.47,
+   "last_price": 389.23,
+   "gap_pct": -1.13,
    "atr14": 16.87,
    "atr_pct": 4.28,
    "rsi14": 80.3,
@@ -152,11 +135,28 @@
    "prev_low": 390.61,
    "ret_5d_pct": 1.22,
    "ret_20d_pct": 15.16
+  },
+  {
+   "symbol": "NVDA",
+   "prev_close": 136.67,
+   "last_price": 135.65,
+   "gap_pct": -0.74,
+   "atr14": 6.45,
+   "atr_pct": 4.72,
+   "rsi14": 53.3,
+   "sma20": 135.53,
+   "sma50": 162.61,
+   "avg_vol20": 249875125,
+   "dollar_vol_m": 34150.4,
+   "prev_high": 140.48,
+   "prev_low": 135.24,
+   "ret_5d_pct": 1.29,
+   "ret_20d_pct": -12.77
   }
  ],
  "paper_only": true,
  "model": "gemini-4-hydrogen",
- "market_view": "Risk-off premarket with SPY (-0.90% at 729.61) and QQQ (-0.75% at 669.63) gapping down while ^VIX jumps +7.07% to 18.01. Seven of the eight candidates are gapping down worse than QQQ (-1.03% to -1.57%) and mostly below their prior day's lows, while overbought names like AVGO (RSI 80.3) and SHOP (RSI 69.8) face pullback risk. The lone gap-up, COIN (+3.77% to 96.82), is opening directly into SMA20 resistance (96.96) within a -14.86% 20-day downtrend against a weak tape, leaving no high-probability long-only intraday setups.",
+ "market_view": "Risk-off open with SPY down -0.47% (726.20), QQQ down -0.58% (665.72), and ^VIX up +4.52% (17.58). Seven of the eight candidates are gapping down (-0.66% to -2.75%) with most trading below or right on prior-day lows, while the sole gainer (COIN, +4.78%) is gapping nearly 0.85 ATR into prior-day high resistance (98.56) within a broader downtrend (ret_20d -14.86%, SMA50 119.37). With broad indices weak and no clean long-only continuation or pullback setups, staying in cash is the disciplined choice.",
  "no_trade": true,
  "picks": [],
  "rejected": []
