@@ -1,6 +1,6 @@
 {
- "session": "premarket",
- "generated_utc": "2027-01-01T13:07+00:00",
+ "session": "open",
+ "generated_utc": "2027-01-01T14:37+00:00",
  "capital_usd": 1000,
  "market_context": {
   "SPY": {
@@ -155,8 +155,8 @@
   }
  ],
  "paper_only": true,
- "model": "gemini-4-hydrogen",
- "market_view": "Risk-off premarket with SPY down 0.85% (723.41), QQQ down 1.06% (662.52), and VIX up 5.17% to 17.69. Every candidate is gapping down (-0.21% to -0.79%), six of eight sit below their 50-day SMAs with negative 5-day returns (-3.57% to -6.39% across seven names), and the only two names in intact uptrends (SHOP at RSI 75.1 and PLTR at RSI 79.9) are overbought into broad tech weakness. Standing aside in cash today to avoid catching falling opens in a weak tape.",
+ "model": "gemini-3.6-flash",
+ "market_view": "Broad market weakness with SPY down 0.85%, QQQ down 1.06%, and VIX rising 5.17% at open. All candidates are gapping down into market selling pressure, making long-only intraday setups high risk and low probability.",
  "no_trade": true,
  "picks": [],
  "rejected": []
